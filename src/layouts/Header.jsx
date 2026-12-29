@@ -5,6 +5,7 @@ import Image from "../components/Image";
 import logo from "../assets/logo.png";
 import Button from "../components/Button";
 import { FcCamera } from "react-icons/fc";
+import { Link } from "react-router-dom";
 
 const Header = () => {
   return (
@@ -12,7 +13,9 @@ const Header = () => {
       <Container>
         <Flex className={"justify-between"}>
           <div className="flex gap-x-2 items-center">
+            <Link to={"/"}>
             <Image imgSrc={logo} />
+            </Link>
             <FcCamera className={"text-2xl"}/>
           </div>
           <div className="">
@@ -22,9 +25,9 @@ const Header = () => {
                   "gap-x-10 font-inter text-[15px] text-[#F1F5F9] font-medium"
                 }
               >
-                <li>Home</li>
-                <li>About</li>
-                <li>Skills</li>
+                <li><Link to={"/"}>Home</Link></li>
+                <li><Link to={"/about"}>About</Link></li>
+                <li><Link to={"/skills"}>Skills</Link></li>
                 <li>Projects</li>
                 <li>Experience</li>
                 <li>Contact</li>
